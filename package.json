@@ -1,0 +1,21 @@
+{
+  "name": "orderapp",
+  "version": "1.0.0",
+  "description": "implementing multiple cluster handle n num of request to create order using pm2",
+  "main": "redisLockApp.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node redisLockApp.js"
+  },
+  "author": "Arjune.m.s",
+  "license": "ISC",
+  "dependencies": {
+    "amqplib": "^0.10.9",
+    "axios": "^1.12.2",
+    "express": "^5.1.0",
+    "ioredis": "^5.7.0",
+    "knex": "^3.1.0",
+    "pg": "^8.16.3",
+    "redlock": "^4.2.0"
+  }
+}
